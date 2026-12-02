@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: #080808;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: white;
+    font-size: 25px;
+}
+
+header h2 span {
+    color: #c9a227;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c9a227;
+}
+
+.btn-login {
+    background-color: #c9a227;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background-color: white;
+    color: black;
+}
+
+.principal {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("../imagens/fundo4740.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.conteudo h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.conteudo h1 span {
+    color: #c9a227;
+}
+
+.conteudo p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #c9a227;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+#servicos {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#servicos h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #c9a227;
+}
+
+.servicos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.servico {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.servico:hover {
+    transform: translateY(-8px);
+}
+
+.servico h3 {
+    color: #c9a227;
+    margin-bottom: 15px;
+}
+
+#sobre {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #1a1a1a;
+}
+
+#sobre h2 {
+    color: #c9a227;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+#contactos {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#contactos h2 {
+    color: #c9a227;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .conteudo h1 {
+        font-size: 38px;
+    }
+
+    .principal {
+        min-height: 500px;
+        padding: 40px 7%;
+    }
+
+    .servicos-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
